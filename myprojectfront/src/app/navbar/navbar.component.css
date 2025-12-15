@@ -1,0 +1,63 @@
+ .navbar-custom {
+            background-color: #1c2347;
+            
+        }
+
+        .navbar-brand img {
+            height: 50px;
+            margin-right: 10px;
+        }
+
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 25px;
+            padding: 5px 12px;
+            width: 220px;
+            margin-left: 20px;
+        }
+
+        .search-bar i {
+            color: gray;
+            margin-right: 8px;
+            font-size: 14px;
+        }
+
+        .search-bar input {
+            border: none;
+            outline: none;
+            font-size: 14px;
+            flex: 1;
+        }
+
+        /* ✅ Navbar link hover effect */
+        .navbar-nav .nav-link {
+            transition: color 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #d6df21 !important;
+            /* Golden Yellow hover */
+        }
+
+       .brand-main {
+  font-size: 32px;            /* Large premium title */
+  font-weight: 800;           /* Bold modern look */
+  color: #ffffff;             /* White */
+  letter-spacing: 1px;
+  font-family: 'Poppins', sans-serif; 
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.brand-tagline {
+  font-size: 14px;            /* Smaller subtitle */
+  font-weight: 400;
+  color: #ffffff;             /* White */
+  font-family: 'Roboto', sans-serif;
+  margin-top: 2px;
+  letter-spacing: 0.5px;
+}
+
+
